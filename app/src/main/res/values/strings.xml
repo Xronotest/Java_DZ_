@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">User Grid</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="avatar">Аватар</string>
+    <string name="status">Статус пользователя</string>
+</resources>
